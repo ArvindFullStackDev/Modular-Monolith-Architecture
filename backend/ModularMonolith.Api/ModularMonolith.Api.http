@@ -1,0 +1,6 @@
+@ModularMonolith.Api_HostAddress = http://localhost:5015
+
+GET {{ModularMonolith.Api_HostAddress}}/weatherforecast/
+Accept: application/json
+
+###

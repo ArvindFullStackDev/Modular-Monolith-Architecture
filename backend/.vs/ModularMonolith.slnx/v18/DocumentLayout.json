@@ -1,0 +1,190 @@
+{
+  "Version": 1,
+  "WorkspaceRootPath": "E:\\Project\\System Architecture\\Modular Monolith architecture\\backend\\",
+  "Documents": [
+    {
+      "AbsoluteMoniker": "D:0:0:{4D3A3EB4-AB00-268B-FDF4-097FFEEA3077}|ModularMonolith.SharedKernel\\ModularMonolith.SharedKernel.csproj|e:\\project\\system architecture\\modular monolith architecture\\backend\\modularmonolith.sharedkernel\\sharedkernelmodule.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{4D3A3EB4-AB00-268B-FDF4-097FFEEA3077}|ModularMonolith.SharedKernel\\ModularMonolith.SharedKernel.csproj|solutionrelative:modularmonolith.sharedkernel\\sharedkernelmodule.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{4D3A3EB4-AB00-268B-FDF4-097FFEEA3077}|ModularMonolith.SharedKernel\\ModularMonolith.SharedKernel.csproj|e:\\project\\system architecture\\modular monolith architecture\\backend\\modularmonolith.sharedkernel\\interfaces\\irepository.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{4D3A3EB4-AB00-268B-FDF4-097FFEEA3077}|ModularMonolith.SharedKernel\\ModularMonolith.SharedKernel.csproj|solutionrelative:modularmonolith.sharedkernel\\interfaces\\irepository.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{4D3A3EB4-AB00-268B-FDF4-097FFEEA3077}|ModularMonolith.SharedKernel\\ModularMonolith.SharedKernel.csproj|e:\\project\\system architecture\\modular monolith architecture\\backend\\modularmonolith.sharedkernel\\entities\\baseentity.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{4D3A3EB4-AB00-268B-FDF4-097FFEEA3077}|ModularMonolith.SharedKernel\\ModularMonolith.SharedKernel.csproj|solutionrelative:modularmonolith.sharedkernel\\entities\\baseentity.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{DC349A2C-09B2-295A-F748-F37BDADF1565}|ModularMonolith.Api\\ModularMonolith.Api.csproj|e:\\project\\system architecture\\modular monolith architecture\\backend\\modularmonolith.api\\controllers\\orderscontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{DC349A2C-09B2-295A-F748-F37BDADF1565}|ModularMonolith.Api\\ModularMonolith.Api.csproj|solutionrelative:modularmonolith.api\\controllers\\orderscontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{DC349A2C-09B2-295A-F748-F37BDADF1565}|ModularMonolith.Api\\ModularMonolith.Api.csproj|e:\\project\\system architecture\\modular monolith architecture\\backend\\modularmonolith.api\\controllers\\productscontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{DC349A2C-09B2-295A-F748-F37BDADF1565}|ModularMonolith.Api\\ModularMonolith.Api.csproj|solutionrelative:modularmonolith.api\\controllers\\productscontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{DC349A2C-09B2-295A-F748-F37BDADF1565}|ModularMonolith.Api\\ModularMonolith.Api.csproj|e:\\project\\system architecture\\modular monolith architecture\\backend\\modularmonolith.api\\program.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{DC349A2C-09B2-295A-F748-F37BDADF1565}|ModularMonolith.Api\\ModularMonolith.Api.csproj|solutionrelative:modularmonolith.api\\program.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{DC349A2C-09B2-295A-F748-F37BDADF1565}|ModularMonolith.Api\\ModularMonolith.Api.csproj|e:\\project\\system architecture\\modular monolith architecture\\backend\\modularmonolith.api\\weatherforecast.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{DC349A2C-09B2-295A-F748-F37BDADF1565}|ModularMonolith.Api\\ModularMonolith.Api.csproj|solutionrelative:modularmonolith.api\\weatherforecast.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{4919D03A-DC83-8E00-D630-C63035368E09}|ModularMonolith.Modules.Orders\\ModularMonolith.Modules.Orders.csproj|e:\\project\\system architecture\\modular monolith architecture\\backend\\modularmonolith.modules.orders\\ordersmodule.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{4919D03A-DC83-8E00-D630-C63035368E09}|ModularMonolith.Modules.Orders\\ModularMonolith.Modules.Orders.csproj|solutionrelative:modularmonolith.modules.orders\\ordersmodule.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{DC349A2C-09B2-295A-F748-F37BDADF1565}|ModularMonolith.Api\\ModularMonolith.Api.csproj|e:\\project\\system architecture\\modular monolith architecture\\backend\\modularmonolith.api\\controllers\\categoriescontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{DC349A2C-09B2-295A-F748-F37BDADF1565}|ModularMonolith.Api\\ModularMonolith.Api.csproj|solutionrelative:modularmonolith.api\\controllers\\categoriescontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{DC349A2C-09B2-295A-F748-F37BDADF1565}|ModularMonolith.Api\\ModularMonolith.Api.csproj|e:\\project\\system architecture\\modular monolith architecture\\backend\\modularmonolith.api\\controllers\\authcontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{DC349A2C-09B2-295A-F748-F37BDADF1565}|ModularMonolith.Api\\ModularMonolith.Api.csproj|solutionrelative:modularmonolith.api\\controllers\\authcontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    }
+  ],
+  "DocumentGroupContainers": [
+    {
+      "Orientation": 0,
+      "VerticalTabListWidth": 256,
+      "DocumentGroups": [
+        {
+          "DockedWidth": 200,
+          "SelectedChildIndex": 5,
+          "Children": [
+            {
+              "$type": "Document",
+              "DocumentIndex": 1,
+              "Title": "IRepository.cs",
+              "DocumentMoniker": "E:\\Project\\System Architecture\\Modular Monolith architecture\\backend\\ModularMonolith.SharedKernel\\Interfaces\\IRepository.cs",
+              "RelativeDocumentMoniker": "ModularMonolith.SharedKernel\\Interfaces\\IRepository.cs",
+              "ToolTip": "E:\\Project\\System Architecture\\Modular Monolith architecture\\backend\\ModularMonolith.SharedKernel\\Interfaces\\IRepository.cs",
+              "RelativeToolTip": "ModularMonolith.SharedKernel\\Interfaces\\IRepository.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-07-07T17:20:43.1Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 5,
+              "Title": "Program.cs",
+              "DocumentMoniker": "E:\\Project\\System Architecture\\Modular Monolith architecture\\backend\\ModularMonolith.Api\\Program.cs",
+              "RelativeDocumentMoniker": "ModularMonolith.Api\\Program.cs",
+              "ToolTip": "E:\\Project\\System Architecture\\Modular Monolith architecture\\backend\\ModularMonolith.Api\\Program.cs",
+              "RelativeToolTip": "ModularMonolith.Api\\Program.cs",
+              "ViewState": "AgIAABUAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-07-07T17:19:33.342Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 2,
+              "Title": "BaseEntity.cs",
+              "DocumentMoniker": "E:\\Project\\System Architecture\\Modular Monolith architecture\\backend\\ModularMonolith.SharedKernel\\Entities\\BaseEntity.cs",
+              "RelativeDocumentMoniker": "ModularMonolith.SharedKernel\\Entities\\BaseEntity.cs",
+              "ToolTip": "E:\\Project\\System Architecture\\Modular Monolith architecture\\backend\\ModularMonolith.SharedKernel\\Entities\\BaseEntity.cs",
+              "RelativeToolTip": "ModularMonolith.SharedKernel\\Entities\\BaseEntity.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-07-07T17:19:02.691Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 4,
+              "Title": "ProductsController.cs",
+              "DocumentMoniker": "E:\\Project\\System Architecture\\Modular Monolith architecture\\backend\\ModularMonolith.Api\\Controllers\\ProductsController.cs",
+              "RelativeDocumentMoniker": "ModularMonolith.Api\\Controllers\\ProductsController.cs",
+              "ToolTip": "E:\\Project\\System Architecture\\Modular Monolith architecture\\backend\\ModularMonolith.Api\\Controllers\\ProductsController.cs",
+              "RelativeToolTip": "ModularMonolith.Api\\Controllers\\ProductsController.cs",
+              "ViewState": "AgIAACAAAAAAAAAAAAAgwAAAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-07-07T17:18:30.272Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 3,
+              "Title": "OrdersController.cs",
+              "DocumentMoniker": "E:\\Project\\System Architecture\\Modular Monolith architecture\\backend\\ModularMonolith.Api\\Controllers\\OrdersController.cs",
+              "RelativeDocumentMoniker": "ModularMonolith.Api\\Controllers\\OrdersController.cs",
+              "ToolTip": "E:\\Project\\System Architecture\\Modular Monolith architecture\\backend\\ModularMonolith.Api\\Controllers\\OrdersController.cs",
+              "RelativeToolTip": "ModularMonolith.Api\\Controllers\\OrdersController.cs",
+              "ViewState": "AgIAAAYAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-07-07T17:18:29.176Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 0,
+              "Title": "SharedKernelModule.cs",
+              "DocumentMoniker": "E:\\Project\\System Architecture\\Modular Monolith architecture\\backend\\ModularMonolith.SharedKernel\\SharedKernelModule.cs",
+              "RelativeDocumentMoniker": "ModularMonolith.SharedKernel\\SharedKernelModule.cs",
+              "ToolTip": "E:\\Project\\System Architecture\\Modular Monolith architecture\\backend\\ModularMonolith.SharedKernel\\SharedKernelModule.cs",
+              "RelativeToolTip": "ModularMonolith.SharedKernel\\SharedKernelModule.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-07-07T17:18:55.498Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 6,
+              "Title": "WeatherForecast.cs",
+              "DocumentMoniker": "E:\\Project\\System Architecture\\Modular Monolith architecture\\backend\\ModularMonolith.Api\\WeatherForecast.cs",
+              "RelativeDocumentMoniker": "ModularMonolith.Api\\WeatherForecast.cs",
+              "ToolTip": "E:\\Project\\System Architecture\\Modular Monolith architecture\\backend\\ModularMonolith.Api\\WeatherForecast.cs",
+              "RelativeToolTip": "ModularMonolith.Api\\WeatherForecast.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-07-07T17:19:39.405Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 7,
+              "Title": "OrdersModule.cs",
+              "DocumentMoniker": "E:\\Project\\System Architecture\\Modular Monolith architecture\\backend\\ModularMonolith.Modules.Orders\\OrdersModule.cs",
+              "RelativeDocumentMoniker": "ModularMonolith.Modules.Orders\\OrdersModule.cs",
+              "ToolTip": "E:\\Project\\System Architecture\\Modular Monolith architecture\\backend\\ModularMonolith.Modules.Orders\\OrdersModule.cs",
+              "RelativeToolTip": "ModularMonolith.Modules.Orders\\OrdersModule.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-07-07T17:19:12.944Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 8,
+              "Title": "CategoriesController.cs",
+              "DocumentMoniker": "E:\\Project\\System Architecture\\Modular Monolith architecture\\backend\\ModularMonolith.Api\\Controllers\\CategoriesController.cs",
+              "RelativeDocumentMoniker": "ModularMonolith.Api\\Controllers\\CategoriesController.cs",
+              "ToolTip": "E:\\Project\\System Architecture\\Modular Monolith architecture\\backend\\ModularMonolith.Api\\Controllers\\CategoriesController.cs",
+              "RelativeToolTip": "ModularMonolith.Api\\Controllers\\CategoriesController.cs",
+              "ViewState": "AgIAAAMAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-07-07T17:18:27.021Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 9,
+              "Title": "AuthController.cs",
+              "DocumentMoniker": "E:\\Project\\System Architecture\\Modular Monolith architecture\\backend\\ModularMonolith.Api\\Controllers\\AuthController.cs",
+              "RelativeDocumentMoniker": "ModularMonolith.Api\\Controllers\\AuthController.cs",
+              "ToolTip": "E:\\Project\\System Architecture\\Modular Monolith architecture\\backend\\ModularMonolith.Api\\Controllers\\AuthController.cs",
+              "RelativeToolTip": "ModularMonolith.Api\\Controllers\\AuthController.cs",
+              "ViewState": "AgIAABMAAAAAAAAAAAAQwAAAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-07-07T17:18:22.155Z",
+              "EditorCaption": ""
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}

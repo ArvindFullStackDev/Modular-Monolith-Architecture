@@ -1,0 +1,7 @@
+<Solution>
+  <Project Path="ModularMonolith.Api/ModularMonolith.Api.csproj" />
+  <Project Path="ModularMonolith.Modules.Catalog/ModularMonolith.Modules.Catalog.csproj" />
+  <Project Path="ModularMonolith.Modules.Identity/ModularMonolith.Modules.Identity.csproj" />
+  <Project Path="ModularMonolith.Modules.Orders/ModularMonolith.Modules.Orders.csproj" />
+  <Project Path="ModularMonolith.SharedKernel/ModularMonolith.SharedKernel.csproj" />
+</Solution>

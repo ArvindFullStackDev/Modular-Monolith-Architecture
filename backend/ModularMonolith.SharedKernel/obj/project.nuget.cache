@@ -1,0 +1,10 @@
+{
+  "version": 2,
+  "dgSpecHash": "7YliFVasLcg=",
+  "success": true,
+  "projectFilePath": "E:\\Project\\System Architecture\\Modular Monolith architecture\\backend\\ModularMonolith.SharedKernel\\ModularMonolith.SharedKernel.csproj",
+  "expectedPackageFiles": [
+    "C:\\Users\\Rishika\\.nuget\\packages\\microsoft.extensions.dependencyinjection.abstractions\\10.0.9\\microsoft.extensions.dependencyinjection.abstractions.10.0.9.nupkg.sha512"
+  ],
+  "logs": []
+}
